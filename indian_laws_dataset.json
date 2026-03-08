@@ -1,0 +1,3640 @@
+{
+  "laws": [
+    {
+      "id": 1,
+      "section": "IPC Section 379",
+      "act": "Indian Penal Code",
+      "title": "Definition of Theft",
+      "description": "Whoever intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft.",
+      "punishment": "Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred rupees, or with both.",
+      "keywords": [
+        "theft",
+        "movable property",
+        "dishonestly",
+        "possession"
+      ]
+    },
+    {
+      "id": 2,
+      "section": "IPC Section 420",
+      "act": "Indian Penal Code",
+      "title": "Cheating and Dishonestly Inducing Delivery of Property",
+      "description": "Whoever cheats and by means of such cheating induces the person deceived to deliver any property to any person or to lose any property, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+      "punishment": "Imprisonment up to 7 years and/or fine",
+      "keywords": [
+        "cheating",
+        "fraud",
+        "cheating by deception",
+        "dishonest inducement"
+      ]
+    },
+    {
+      "id": 3,
+      "section": "IPC Section 302",
+      "act": "Indian Penal Code",
+      "title": "Punishment for Murder",
+      "description": "Whoever commits murder shall be punished with death or life imprisonment and fine.",
+      "punishment": "Death or life imprisonment with fine",
+      "keywords": [
+        "murder",
+        "death",
+        "life imprisonment",
+        "killing",
+        "punishment",
+        "ipc 302"
+      ]
+    },
+    {
+      "id": 4,
+      "section": "IPC Section 304",
+      "act": "Indian Penal Code",
+      "title": "Punishment for Culpable Homicide Not Amounting to Murder",
+      "description": "Whoever commits culpable homicide not amounting to murder shall be punished with imprisonment of either description for a term which may extend to six years, or with fine which may extend to one thousand rupees, or with both.",
+      "punishment": "Imprisonment up to 6 years and/or fine up to 1000 rupees",
+      "keywords": [
+        "culpable homicide",
+        "death without intent",
+        "negligence"
+      ]
+    },
+    {
+      "id": 5,
+      "section": "IPC Section 504",
+      "act": "Indian Penal Code",
+      "title": "Intentional Insult with Knowledge that it will Provoke Breach of Peace",
+      "description": "Whoever intentionally insults, and thereby knowingly causes irritation or annoyance, to any person, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine which may extend to one thousand rupees, or with both.",
+      "punishment": "Imprisonment up to 2 years and/or fine up to 1000 rupees",
+      "keywords": [
+        "insult",
+        "provocation",
+        "breach of peace",
+        "intentional disrespect"
+      ]
+    },
+    {
+      "id": 6,
+      "section": "IPC Section 509",
+      "act": "Indian Penal Code",
+      "title": "Word, Gesture or Act Intended to Insult the Modesty of a Woman",
+      "description": "Whoever intending to insult the modesty of any woman, utters any word, makes any sound or gesture, or exhibits any object, intending that such word or sound shall be heard, or that such gesture or object shall be seen, by such woman, or intrudes upon the privacy of such woman.",
+      "punishment": "Imprisonment up to 3 years and/or fine up to 2000 rupees",
+      "keywords": [
+        "modesty",
+        "insult",
+        "harassment",
+        "indecency"
+      ]
+    },
+    {
+      "id": 7,
+      "section": "IPC Section 307",
+      "act": "Indian Penal Code",
+      "title": "Attempt to Murder",
+      "description": "Whoever does any act with such intention or knowledge, and with such preparation or attempt as falls short of the act from which death would result by the doing of that act upon that person, is said in law to attempt to cause death.",
+      "punishment": "Imprisonment up to 10 years and/or fine up to 1000 rupees",
+      "keywords": [
+        "attempt to murder",
+        "attempted killing",
+        "intent to kill"
+      ]
+    },
+    {
+      "id": 8,
+      "section": "IPC Section 503",
+      "act": "Indian Penal Code",
+      "title": "Definition of Criminal Intimidation",
+      "description": "Whoever threatens another with any injury to his person, reputation or property, or to the person or reputation of any one in whom that person is interested, with intent to cause alarm to that person, or to cause that person to do any act which he is legally entitled to omit, or to omit to do any act which that person is legally entitled to do, as the means of avoiding the execution of such threat, commits criminal intimidation.",
+      "punishment": "Imprisonment up to 2 years and/or fine up to 1000 rupees",
+      "keywords": [
+        "intimidation",
+        "threat",
+        "criminal intimidation",
+        "threatening"
+      ]
+    },
+    {
+      "id": 9,
+      "section": "IPC Section 448",
+      "act": "Indian Penal Code",
+      "title": "Punishment for Criminal Intimidation",
+      "description": "Whoever, in order to cause fear or alarm to the public, does any act which is designated to commit or known to be likely to commit criminal trespass, theft, or mischief, shall be punished with imprisonment which may extend to six months, or with fine which may extend to two hundred and fifty rupees, or with both.",
+      "punishment": "Imprisonment up to 6 months and/or fine up to 250 rupees",
+      "keywords": [
+        "criminal trespass",
+        "trespassing",
+        "unlawful entry",
+        "property"
+      ]
+    },
+    {
+      "id": 10,
+      "section": "IPC Article 21",
+      "act": "Constitution of India",
+      "title": "Right to Life and Personal Liberty",
+      "description": "No person shall be deprived of his life or personal liberty except according to procedure established by law. This fundamental right protects the right to life, personal liberty, freedom of speech, and freedom of association.",
+      "punishment": "N/A - Fundamental Right",
+      "keywords": [
+        "right to life",
+        "personal liberty",
+        "fundamental right",
+        "constitution"
+      ]
+    },
+    {
+      "id": 11,
+      "section": "IPC Section 96-106",
+      "act": "Indian Penal Code",
+      "title": "General Exceptions vs Right of Private Defence",
+      "description": "Nothing is an offense by reason of any harm which it may cause to a person against whom it is so directed, if the act is committed in good faith for the benefit of that person. For self-defence, a person has the right to use reasonable force necessary to protect themselves or their property when under immediate threat of wrongful harm.",
+      "punishment": "N/A - Self-Defence Right",
+      "keywords": [
+        "self defense",
+        "private defence",
+        "right to defence",
+        "justified",
+        "lawful"
+      ]
+    },
+    {
+      "id": 12,
+      "section": "IPC Section 298",
+      "act": "Indian Penal Code",
+      "title": "Defamation",
+      "description": "Whoever, by words either spoken or intended to be read, or by signs or other visible representations, makes or publishes any imputation concerning any person intending to harm, or knowing or having reason to believe that such imputation will harm, the reputation of that person, is said, in the case of the imputation being made or published to be defamatory.",
+      "punishment": "Imprisonment up to 2 years and/or fine up to 5000 rupees",
+      "keywords": [
+        "defamation",
+        "slander",
+        "libel",
+        "reputation",
+        "false statement"
+      ]
+    },
+    {
+      "id": 13,
+      "section": "IPC Section 406",
+      "act": "Indian Penal Code",
+      "title": "Punishment for Criminal Breach of Trust",
+      "description": "Whoever, being in any manner entrusted with property, or with any dominion over property in his capacity of a public servant or by virtue of any legal obligation, dishonestly misappropriates or converts to his own use any part of that property, or willfully suffers any other person so to do.",
+      "punishment": "Imprisonment up to 7 years and/or fine",
+      "keywords": [
+        "breach of trust",
+        "misappropriation",
+        "embezzlement",
+        "entrusted property"
+      ]
+    },
+    {
+      "id": 14,
+      "section": "IPC Section 435",
+      "act": "Indian Penal Code",
+      "title": "Punishment for Arson",
+      "description": "Whoever commits mischief by fire or any explosive substance intending to cause, or knowing that it is likely to cause, loss of life or loss of, or damage to, any property, shall be punished with imprisonment which may extend to life, or with fine.",
+      "punishment": "Imprisonment up to life and/or fine",
+      "keywords": [
+        "arson",
+        "fire",
+        "burning property",
+        "intentional fire"
+      ]
+    },
+    {
+      "id": 15,
+      "section": "IPC Section 376",
+      "act": "Indian Penal Code",
+      "title": "Punishment for Rape",
+      "description": "Whoever commits rape shall be punished with imprisonment of either description for a term which shall not be less than ten years, but which may be for life, and shall also be liable to fine.",
+      "punishment": "Imprisonment at least 10 years, up to life imprisonment, and fine",
+      "keywords": [
+        "rape",
+        "sexual assault",
+        "sexual violence",
+        "consent"
+      ]
+    },
+    {
+      "id": 16,
+      "section": "IPC Section 498A",
+      "act": "Indian Penal Code",
+      "title": "Dowry Deaths and Cruelty to Married Women",
+      "description": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine.",
+      "punishment": "Imprisonment up to 3 years and/or fine",
+      "keywords": [
+        "dowry",
+        "cruelty",
+        "married woman",
+        "domestic violence",
+        "harassment"
+      ]
+    },
+    {
+      "id": 17,
+      "section": "IPC Section 354",
+      "act": "Indian Penal Code",
+      "title": "Outraging Modesty of a Woman",
+      "description": "Whoever intends to insult the modesty of any woman, makes any movement, gesture or expression, attempts to remove or knowingly does any other act which is intended to insult the modesty of that woman, shall be punished with imprisonment up to three years and fine up to 2000 rupees.",
+      "punishment": "Imprisonment up to 3 years and/or fine up to 2000 rupees",
+      "keywords": [
+        "modesty",
+        "harassment",
+        "assault",
+        "indecent act",
+        "woman"
+      ]
+    },
+    {
+      "id": 18,
+      "section": "IPC Section 294",
+      "act": "Indian Penal Code",
+      "title": "Obscene Language and Gestures",
+      "description": "Whoever, to the annoyance of others, sings, recites or utters any obscene song, ballad or words, in or near any public place, shall be punished with imprisonment which may extend to three months, or with fine which may extend to two hundred rupees, or with both.",
+      "punishment": "Imprisonment up to 3 months and/or fine up to 200 rupees",
+      "keywords": [
+        "obscene",
+        "vulgar",
+        "abusive language",
+        "public nuisance"
+      ]
+    },
+    {
+      "id": 19,
+      "section": "IPC Section 375",
+      "act": "Indian Penal Code",
+      "title": "Definition of Rape",
+      "description": "A man is said to commit rape who, except in the cases herein excepted, has sexual intercourse with a woman under circumstances falling under any of the six following heads: First, against her will; Secondly, without her consent.",
+      "punishment": "See Section 376 for punishment",
+      "keywords": [
+        "rape",
+        "sexual intercourse",
+        "consent",
+        "definition"
+      ]
+    },
+    {
+      "id": 20,
+      "section": "IPC Section 201",
+      "act": "Indian Penal Code",
+      "title": "Causing Disappearance of Evidence",
+      "description": "Whoever, knowing that an offence has been committed, intentionally causes any evidence of the commission of that offence, or any part of such evidence, to disappear, with the intention of screening the offender from punishment, or with the knowledge that he is likely to screen the offender from punishment, shall be punished with imprisonment up to seven years and fine.",
+      "punishment": "Imprisonment up to 7 years and fine",
+      "keywords": [
+        "tampering evidence",
+        "destroying evidence",
+        "obstruction of justice"
+      ]
+    },
+    {
+      "section": "IPC Section 500",
+      "act": "Indian Penal Code",
+      "title": "Defamation",
+      "description": "Whoever by words spoken or intended to be read, or by signs or other visible representations, makes or publishes any imputation concerning any person intending to harm the reputation of that person.",
+      "punishment": "Imprisonment up to 2 years and/or fine up to 5000 rupees",
+      "keywords": [
+        "defamation",
+        "slander",
+        "libel",
+        "reputation",
+        "character assassination"
+      ],
+      "id": 21
+    },
+    {
+      "section": "IPC Section 507",
+      "act": "Indian Penal Code",
+      "title": "Criminal Intimidation by Anonymous Communication",
+      "description": "Whoever commits criminal intimidation by an anonymous communication or an anonymous sign, intending thereby to cause alarm to that person, shall be punished.",
+      "punishment": "Imprisonment up to 6 months or fine up to 250 rupees",
+      "keywords": [
+        "intimidation",
+        "anonymous",
+        "threat",
+        "communication"
+      ],
+      "id": 22
+    },
+    {
+      "section": "IPC Section 471",
+      "act": "Indian Penal Code",
+      "title": "Using as Genuine a Forged Document or Electronic Record",
+      "description": "Whoever fraudulently or dishonestly uses as genuine any document which is forged knowing or having reason to believe that such document is forged.",
+      "punishment": "Imprisonment up to 7 years and fine",
+      "keywords": [
+        "forgery",
+        "forged",
+        "document",
+        "fraudulent",
+        "genuine"
+      ],
+      "id": 23
+    },
+    {
+      "id": 24,
+      "section": "IPC Section 120B",
+      "act": "Indian Penal Code",
+      "title": "Criminal Conspiracy",
+      "description": "Criminal Conspiracy is covered under IPC Section 120B.",
+      "punishment": "Punishment same as abetment of the offence or imprisonment up to 6 months or fine.",
+      "keywords": [
+        "criminal",
+        "conspiracy",
+        "ipc 120b",
+        "section 120b"
+      ]
+    },
+    {
+      "id": 25,
+      "section": "IPC Section 141",
+      "act": "Indian Penal Code",
+      "title": "Unlawful Assembly",
+      "description": "Unlawful Assembly is covered under IPC Section 141.",
+      "punishment": "Imprisonment up to 6 months or fine or both.",
+      "keywords": [
+        "unlawful",
+        "assembly",
+        "ipc 141",
+        "section 141"
+      ]
+    },
+    {
+      "id": 26,
+      "section": "IPC Section 171E",
+      "act": "Indian Penal Code",
+      "title": "Bribery in Elections",
+      "description": "Bribery in Elections is covered under IPC Section 171E.",
+      "punishment": "Imprisonment up to 1 year or fine or both.",
+      "keywords": [
+        "bribery",
+        "elections",
+        "ipc 171e",
+        "section 171e"
+      ]
+    },
+    {
+      "id": 27,
+      "section": "IPC Section 186",
+      "act": "Indian Penal Code",
+      "title": "Obstructing Public Servant",
+      "description": "Obstructing Public Servant is covered under IPC Section 186.",
+      "punishment": "Imprisonment up to 3 months or fine up to ₹500 or both.",
+      "keywords": [
+        "obstructing",
+        "public",
+        "servant",
+        "ipc 186",
+        "section 186"
+      ]
+    },
+    {
+      "id": 28,
+      "section": "IPC Section 191",
+      "act": "Indian Penal Code",
+      "title": "Giving False Evidence",
+      "description": "Giving False Evidence is covered under IPC Section 191.",
+      "punishment": "Imprisonment up to 7 years and fine.",
+      "keywords": [
+        "giving",
+        "false",
+        "evidence",
+        "ipc 191",
+        "section 191"
+      ]
+    },
+    {
+      "id": 29,
+      "section": "IPC Section 323",
+      "act": "Indian Penal Code",
+      "title": "Voluntarily Causing Hurt",
+      "description": "Voluntarily Causing Hurt is covered under IPC Section 323.",
+      "punishment": "Imprisonment up to 1 year or fine up to ₹1000 or both.",
+      "keywords": [
+        "voluntarily",
+        "causing",
+        "hurt",
+        "ipc 323",
+        "section 323"
+      ]
+    },
+    {
+      "id": 30,
+      "section": "IPC Section 378",
+      "act": "Indian Penal Code",
+      "title": "Theft",
+      "description": "Theft is covered under IPC Section 378.",
+      "punishment": "Imprisonment up to 3 years or fine or both.",
+      "keywords": [
+        "theft",
+        "ipc 378",
+        "section 378"
+      ]
+    },
+    {
+      "id": 31,
+      "section": "IPC Section 390",
+      "act": "Indian Penal Code",
+      "title": "Robbery",
+      "description": "Robbery is covered under IPC Section 390.",
+      "punishment": "Rigorous imprisonment up to 10 years and fine.",
+      "keywords": [
+        "robbery",
+        "ipc 390",
+        "section 390"
+      ]
+    },
+    {
+      "id": 32,
+      "section": "IPC Section 395",
+      "act": "Indian Penal Code",
+      "title": "Dacoity",
+      "description": "Dacoity is covered under IPC Section 395.",
+      "punishment": "Life imprisonment or rigorous imprisonment up to 10 years and fine.",
+      "keywords": [
+        "dacoity",
+        "ipc 395",
+        "section 395"
+      ]
+    },
+    {
+      "id": 33,
+      "section": "IPC Section 415",
+      "act": "Indian Penal Code",
+      "title": "Cheating",
+      "description": "Cheating is covered under IPC Section 415.",
+      "punishment": "Imprisonment up to 1 year or fine or both.",
+      "keywords": [
+        "cheating",
+        "ipc 415",
+        "section 415"
+      ]
+    },
+    {
+      "id": 34,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 4",
+      "title": "Age limit for driving motor vehicles",
+      "description": "A person must be at least 18 years old to drive a motor vehicle in India. A person aged 16 years may drive a gearless motorcycle with engine capacity not exceeding 50cc with guardian consent.",
+      "punishment_reference": "Section 181 – Driving without licence",
+      "punishment": "Refer Section 181 – Driving without licence",
+      "keywords": [
+        "driving age",
+        "under 18 driving",
+        "minor driving",
+        "vehicle age limit",
+        "motor vehicles act section 4"
+      ]
+    },
+    {
+      "id": 35,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 18",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 102 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "penalty",
+        "regulation",
+        "offence",
+        "motor vehicles act, 1988 section 18"
+      ],
+      "punishment_reference": "Section 102 – Penalty for violation"
+    },
+    {
+      "id": 36,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 78",
+      "title": "Fraudulent action",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 145 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "legal compliance",
+        "documentation",
+        "offence",
+        "consumer protection act, 2019 section 78"
+      ],
+      "punishment_reference": "Section 145 – Penalty for violation"
+    },
+    {
+      "id": 37,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 46",
+      "title": "Fraudulent action",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 211 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "offence",
+        "regulation",
+        "citizen rights",
+        "ipc 46",
+        "section 46"
+      ],
+      "punishment_reference": "Section 211 – Penalty for violation"
+    },
+    {
+      "id": 38,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 138",
+      "title": "Public safety obligation",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 250 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "authority",
+        "citizen rights",
+        "law violation",
+        "juvenile justice act, 2015 section 138"
+      ],
+      "punishment_reference": "Section 250 – Penalty for violation"
+    },
+    {
+      "id": 39,
+      "act": "Companies Act, 2013",
+      "section": "Section 203",
+      "title": "Negligence causing risk",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 275 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "unauthorized activity",
+        "regulation",
+        "law violation",
+        "companies act, 2013 section 203"
+      ],
+      "punishment_reference": "Section 275 – Penalty for violation"
+    },
+    {
+      "id": 40,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 98",
+      "title": "Unauthorized activity",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 215 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "regulation",
+        "citizen rights",
+        "documentation",
+        "right to information act, 2005 section 98"
+      ],
+      "punishment_reference": "Section 215 – Penalty for violation"
+    },
+    {
+      "id": 41,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 24",
+      "title": "Improper use of property",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 121 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "unauthorized activity",
+        "negligence",
+        "documentation",
+        "code of criminal procedure, 1973 section 24"
+      ],
+      "punishment_reference": "Section 121 – Penalty for violation"
+    },
+    {
+      "id": 42,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 95",
+      "title": "Public safety obligation",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 283 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "legal compliance",
+        "regulation",
+        "unauthorized activity",
+        "information technology act, 2000 section 95"
+      ],
+      "punishment_reference": "Section 283 – Penalty for violation"
+    },
+    {
+      "id": 43,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 207",
+      "title": "Failure to maintain records",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 207 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "documentation",
+        "fraud",
+        "regulation",
+        "consumer protection act, 2019 section 207"
+      ],
+      "punishment_reference": "Section 207 – Penalty for violation"
+    },
+    {
+      "id": 44,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 291",
+      "title": "Unauthorized activity",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 262 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "authority",
+        "documentation",
+        "penalty",
+        "ipc 291",
+        "section 291"
+      ],
+      "punishment_reference": "Section 262 – Penalty for violation"
+    },
+    {
+      "id": 45,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 13",
+      "title": "Unauthorized activity",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 119 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "unauthorized activity",
+        "negligence",
+        "penalty",
+        "right to information act, 2005 section 13"
+      ],
+      "punishment_reference": "Section 119 – Penalty for violation"
+    },
+    {
+      "id": 46,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 134",
+      "title": "Failure to maintain records",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 239 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "regulation",
+        "law violation",
+        "legal compliance",
+        "juvenile justice act, 2015 section 134"
+      ],
+      "punishment_reference": "Section 239 – Penalty for violation"
+    },
+    {
+      "id": 47,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 164",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 201 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "unauthorized activity",
+        "negligence",
+        "documentation",
+        "consumer protection act, 2019 section 164"
+      ],
+      "punishment_reference": "Section 201 – Penalty for violation"
+    },
+    {
+      "id": 48,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 296",
+      "title": "Fraudulent action",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 204 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "penalty",
+        "authority",
+        "legal compliance",
+        "ipc 296",
+        "section 296"
+      ],
+      "punishment_reference": "Section 204 – Penalty for violation"
+    },
+    {
+      "id": 49,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 280",
+      "title": "Negligence causing risk",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 286 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "law violation",
+        "public safety",
+        "regulation",
+        "right to information act, 2005 section 280"
+      ],
+      "punishment_reference": "Section 286 – Penalty for violation"
+    },
+    {
+      "id": 50,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 287",
+      "title": "Unauthorized activity",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 235 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "negligence",
+        "citizen rights",
+        "public safety",
+        "consumer protection act, 2019 section 287"
+      ],
+      "punishment_reference": "Section 235 – Penalty for violation"
+    },
+    {
+      "id": 51,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 109",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 269 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "offence",
+        "legal compliance",
+        "documentation",
+        "information technology act, 2000 section 109"
+      ],
+      "punishment_reference": "Section 269 – Penalty for violation"
+    },
+    {
+      "id": 52,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 127",
+      "title": "General compliance requirement",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 290 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "fraud",
+        "regulation",
+        "legal compliance",
+        "information technology act, 2000 section 127"
+      ],
+      "punishment_reference": "Section 290 – Penalty for violation"
+    },
+    {
+      "id": 53,
+      "act": "Companies Act, 2013",
+      "section": "Section 135",
+      "title": "Fraudulent action",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 288 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "fraud",
+        "public safety",
+        "regulation",
+        "companies act, 2013 section 135"
+      ],
+      "punishment_reference": "Section 288 – Penalty for violation"
+    },
+    {
+      "id": 54,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 213",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 107 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "legal compliance",
+        "unauthorized activity",
+        "penalty",
+        "indian contract act, 1872 section 213"
+      ],
+      "punishment_reference": "Section 107 – Penalty for violation"
+    },
+    {
+      "id": 55,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 107",
+      "title": "Improper use of property",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 297 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "authority",
+        "law violation",
+        "regulation",
+        "right to information act, 2005 section 107"
+      ],
+      "punishment_reference": "Section 297 – Penalty for violation"
+    },
+    {
+      "id": 56,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 53",
+      "title": "Improper use of property",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 128 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "public safety",
+        "regulation",
+        "law violation",
+        "ipc 53",
+        "section 53"
+      ],
+      "punishment_reference": "Section 128 – Penalty for violation"
+    },
+    {
+      "id": 57,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 261",
+      "title": "Unauthorized activity",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 101 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "authority",
+        "negligence",
+        "fraud",
+        "information technology act, 2000 section 261"
+      ],
+      "punishment_reference": "Section 101 – Penalty for violation"
+    },
+    {
+      "id": 58,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 63",
+      "title": "Unauthorized activity",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 184 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "unauthorized activity",
+        "offence",
+        "citizen rights",
+        "code of criminal procedure, 1973 section 63"
+      ],
+      "punishment_reference": "Section 184 – Penalty for violation"
+    },
+    {
+      "id": 59,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 182",
+      "title": "Failure to maintain records",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 268 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "documentation",
+        "law violation",
+        "public safety",
+        "code of criminal procedure, 1973 section 182"
+      ],
+      "punishment_reference": "Section 268 – Penalty for violation"
+    },
+    {
+      "id": 60,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 64",
+      "title": "Negligence causing risk",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 243 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "penalty",
+        "unauthorized activity",
+        "public safety",
+        "consumer protection act, 2019 section 64"
+      ],
+      "punishment_reference": "Section 243 – Penalty for violation"
+    },
+    {
+      "id": 61,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 282",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 102 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "negligence",
+        "public safety",
+        "law violation",
+        "environment protection act, 1986 section 282"
+      ],
+      "punishment_reference": "Section 102 – Penalty for violation"
+    },
+    {
+      "id": 62,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 281",
+      "title": "Fraudulent action",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 215 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "authority",
+        "penalty",
+        "negligence",
+        "code of criminal procedure, 1973 section 281"
+      ],
+      "punishment_reference": "Section 215 – Penalty for violation"
+    },
+    {
+      "id": 63,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 100",
+      "title": "Failure to maintain records",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 139 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "regulation",
+        "legal compliance",
+        "public safety",
+        "motor vehicles act, 1988 section 100"
+      ],
+      "punishment_reference": "Section 139 – Penalty for violation"
+    },
+    {
+      "id": 64,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 237",
+      "title": "Public safety obligation",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 202 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "law violation",
+        "legal compliance",
+        "penalty",
+        "code of criminal procedure, 1973 section 237"
+      ],
+      "punishment_reference": "Section 202 – Penalty for violation"
+    },
+    {
+      "id": 65,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 260",
+      "title": "Negligence causing risk",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 289 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "regulation",
+        "citizen rights",
+        "fraud",
+        "juvenile justice act, 2015 section 260"
+      ],
+      "punishment_reference": "Section 289 – Penalty for violation"
+    },
+    {
+      "id": 66,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 37",
+      "title": "General compliance requirement",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 284 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "fraud",
+        "legal compliance",
+        "unauthorized activity",
+        "information technology act, 2000 section 37"
+      ],
+      "punishment_reference": "Section 284 – Penalty for violation"
+    },
+    {
+      "id": 67,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 188",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 118 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "citizen rights",
+        "negligence",
+        "offence",
+        "indian contract act, 1872 section 188"
+      ],
+      "punishment_reference": "Section 118 – Penalty for violation"
+    },
+    {
+      "id": 68,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 16",
+      "title": "General compliance requirement",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 197 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "law violation",
+        "negligence",
+        "legal compliance",
+        "indian contract act, 1872 section 16"
+      ],
+      "punishment_reference": "Section 197 – Penalty for violation"
+    },
+    {
+      "id": 69,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 7",
+      "title": "Negligence causing risk",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 199 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "unauthorized activity",
+        "public safety",
+        "negligence",
+        "juvenile justice act, 2015 section 7"
+      ],
+      "punishment_reference": "Section 199 – Penalty for violation"
+    },
+    {
+      "id": 70,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 139",
+      "title": "General compliance requirement",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 282 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "unauthorized activity",
+        "offence",
+        "negligence",
+        "juvenile justice act, 2015 section 139"
+      ],
+      "punishment_reference": "Section 282 – Penalty for violation"
+    },
+    {
+      "id": 71,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 220",
+      "title": "Public safety obligation",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 239 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "public safety",
+        "offence",
+        "documentation",
+        "consumer protection act, 2019 section 220"
+      ],
+      "punishment_reference": "Section 239 – Penalty for violation"
+    },
+    {
+      "id": 72,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 202",
+      "title": "Public safety obligation",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 200 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "regulation",
+        "penalty",
+        "legal compliance",
+        "environment protection act, 1986 section 202"
+      ],
+      "punishment_reference": "Section 200 – Penalty for violation"
+    },
+    {
+      "id": 73,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 104",
+      "title": "General compliance requirement",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 220 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "offence",
+        "documentation",
+        "penalty",
+        "juvenile justice act, 2015 section 104"
+      ],
+      "punishment_reference": "Section 220 – Penalty for violation"
+    },
+    {
+      "id": 74,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 160",
+      "title": "Fraudulent action",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 146 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "fraud",
+        "regulation",
+        "unauthorized activity",
+        "environment protection act, 1986 section 160"
+      ],
+      "punishment_reference": "Section 146 – Penalty for violation"
+    },
+    {
+      "id": 75,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 137",
+      "title": "Failure to maintain records",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 259 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "negligence",
+        "authority",
+        "unauthorized activity",
+        "ipc 137",
+        "section 137"
+      ],
+      "punishment_reference": "Section 259 – Penalty for violation"
+    },
+    {
+      "id": 76,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 177",
+      "title": "Public safety obligation",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 295 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "fraud",
+        "negligence",
+        "citizen rights",
+        "code of criminal procedure, 1973 section 177"
+      ],
+      "punishment_reference": "Section 295 – Penalty for violation"
+    },
+    {
+      "id": 77,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 34",
+      "title": "Failure to maintain records",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 149 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "penalty",
+        "offence",
+        "public safety",
+        "right to information act, 2005 section 34"
+      ],
+      "punishment_reference": "Section 149 – Penalty for violation"
+    },
+    {
+      "id": 78,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 202",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 126 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "unauthorized activity",
+        "authority",
+        "negligence",
+        "information technology act, 2000 section 202"
+      ],
+      "punishment_reference": "Section 126 – Penalty for violation"
+    },
+    {
+      "id": 79,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 138",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 158 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "citizen rights",
+        "negligence",
+        "law violation",
+        "information technology act, 2000 section 138"
+      ],
+      "punishment_reference": "Section 158 – Penalty for violation"
+    },
+    {
+      "id": 80,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 132",
+      "title": "Public safety obligation",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 159 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "public safety",
+        "unauthorized activity",
+        "regulation",
+        "information technology act, 2000 section 132"
+      ],
+      "punishment_reference": "Section 159 – Penalty for violation"
+    },
+    {
+      "id": 81,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 164",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 215 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "documentation",
+        "citizen rights",
+        "unauthorized activity",
+        "code of criminal procedure, 1973 section 164"
+      ],
+      "punishment_reference": "Section 215 – Penalty for violation"
+    },
+    {
+      "id": 82,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 13",
+      "title": "Negligence causing risk",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 232 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "documentation",
+        "citizen rights",
+        "offence",
+        "consumer protection act, 2019 section 13"
+      ],
+      "punishment_reference": "Section 232 – Penalty for violation"
+    },
+    {
+      "id": 83,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 55",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 250 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "negligence",
+        "public safety",
+        "authority",
+        "ipc 55",
+        "section 55"
+      ],
+      "punishment_reference": "Section 250 – Penalty for violation"
+    },
+    {
+      "id": 84,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 244",
+      "title": "Negligence causing risk",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 142 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "penalty",
+        "legal compliance",
+        "law violation",
+        "motor vehicles act, 1988 section 244"
+      ],
+      "punishment_reference": "Section 142 – Penalty for violation"
+    },
+    {
+      "id": 85,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 300",
+      "title": "Improper use of property",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 266 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "offence",
+        "public safety",
+        "citizen rights",
+        "ipc 300",
+        "section 300"
+      ],
+      "punishment_reference": "Section 266 – Penalty for violation"
+    },
+    {
+      "id": 86,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 145",
+      "title": "Unauthorized activity",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 149 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "offence",
+        "penalty",
+        "documentation",
+        "indian contract act, 1872 section 145"
+      ],
+      "punishment_reference": "Section 149 – Penalty for violation"
+    },
+    {
+      "id": 87,
+      "act": "Companies Act, 2013",
+      "section": "Section 154",
+      "title": "Improper use of property",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 168 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "authority",
+        "documentation",
+        "fraud",
+        "companies act, 2013 section 154"
+      ],
+      "punishment_reference": "Section 168 – Penalty for violation"
+    },
+    {
+      "id": 88,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 175",
+      "title": "Unauthorized activity",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 204 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "regulation",
+        "offence",
+        "citizen rights",
+        "ipc 175",
+        "section 175"
+      ],
+      "punishment_reference": "Section 204 – Penalty for violation"
+    },
+    {
+      "id": 89,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 136",
+      "title": "Public safety obligation",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 110 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "legal compliance",
+        "regulation",
+        "law violation",
+        "environment protection act, 1986 section 136"
+      ],
+      "punishment_reference": "Section 110 – Penalty for violation"
+    },
+    {
+      "id": 90,
+      "act": "Companies Act, 2013",
+      "section": "Section 179",
+      "title": "Negligence causing risk",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 270 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "public safety",
+        "citizen rights",
+        "regulation",
+        "companies act, 2013 section 179"
+      ],
+      "punishment_reference": "Section 270 – Penalty for violation"
+    },
+    {
+      "id": 91,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 205",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 136 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "offence",
+        "authority",
+        "fraud",
+        "code of criminal procedure, 1973 section 205"
+      ],
+      "punishment_reference": "Section 136 – Penalty for violation"
+    },
+    {
+      "id": 92,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 57",
+      "title": "Public safety obligation",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 224 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "fraud",
+        "law violation",
+        "documentation",
+        "code of criminal procedure, 1973 section 57"
+      ],
+      "punishment_reference": "Section 224 – Penalty for violation"
+    },
+    {
+      "id": 93,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 165",
+      "title": "Failure to maintain records",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 183 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "penalty",
+        "public safety",
+        "unauthorized activity",
+        "code of criminal procedure, 1973 section 165"
+      ],
+      "punishment_reference": "Section 183 – Penalty for violation"
+    },
+    {
+      "id": 94,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 96",
+      "title": "General compliance requirement",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 111 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "authority",
+        "law violation",
+        "negligence",
+        "information technology act, 2000 section 96"
+      ],
+      "punishment_reference": "Section 111 – Penalty for violation"
+    },
+    {
+      "id": 95,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 152",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 154 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "citizen rights",
+        "negligence",
+        "unauthorized activity",
+        "indian contract act, 1872 section 152"
+      ],
+      "punishment_reference": "Section 154 – Penalty for violation"
+    },
+    {
+      "id": 96,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 41",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 113 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "penalty",
+        "authority",
+        "law violation",
+        "juvenile justice act, 2015 section 41"
+      ],
+      "punishment_reference": "Section 113 – Penalty for violation"
+    },
+    {
+      "id": 97,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 15",
+      "title": "Fraudulent action",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 103 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "fraud",
+        "regulation",
+        "offence",
+        "information technology act, 2000 section 15"
+      ],
+      "punishment_reference": "Section 103 – Penalty for violation"
+    },
+    {
+      "id": 98,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 6",
+      "title": "Improper use of property",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 182 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "public safety",
+        "negligence",
+        "penalty",
+        "juvenile justice act, 2015 section 6"
+      ],
+      "punishment_reference": "Section 182 – Penalty for violation"
+    },
+    {
+      "id": 99,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 163",
+      "title": "Public safety obligation",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 141 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "offence",
+        "authority",
+        "documentation",
+        "juvenile justice act, 2015 section 163"
+      ],
+      "punishment_reference": "Section 141 – Penalty for violation"
+    },
+    {
+      "id": 100,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 145",
+      "title": "Unauthorized activity",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 248 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "fraud",
+        "citizen rights",
+        "unauthorized activity",
+        "right to information act, 2005 section 145"
+      ],
+      "punishment_reference": "Section 248 – Penalty for violation"
+    },
+    {
+      "id": 101,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 42",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 143 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "fraud",
+        "public safety",
+        "legal compliance",
+        "consumer protection act, 2019 section 42"
+      ],
+      "punishment_reference": "Section 143 – Penalty for violation"
+    },
+    {
+      "id": 102,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 211",
+      "title": "Unauthorized activity",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 205 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "regulation",
+        "law violation",
+        "documentation",
+        "juvenile justice act, 2015 section 211"
+      ],
+      "punishment_reference": "Section 205 – Penalty for violation"
+    },
+    {
+      "id": 103,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 226",
+      "title": "Unauthorized activity",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 222 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "negligence",
+        "citizen rights",
+        "law violation",
+        "environment protection act, 1986 section 226"
+      ],
+      "punishment_reference": "Section 222 – Penalty for violation"
+    },
+    {
+      "id": 104,
+      "act": "Companies Act, 2013",
+      "section": "Section 36",
+      "title": "Negligence causing risk",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 147 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "negligence",
+        "regulation",
+        "legal compliance",
+        "companies act, 2013 section 36"
+      ],
+      "punishment_reference": "Section 147 – Penalty for violation"
+    },
+    {
+      "id": 105,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 183",
+      "title": "Failure to maintain records",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 170 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "penalty",
+        "public safety",
+        "offence",
+        "motor vehicles act, 1988 section 183"
+      ],
+      "punishment_reference": "Section 170 – Penalty for violation"
+    },
+    {
+      "id": 106,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 292",
+      "title": "Improper use of property",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 230 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "citizen rights",
+        "negligence",
+        "fraud",
+        "consumer protection act, 2019 section 292"
+      ],
+      "punishment_reference": "Section 230 – Penalty for violation"
+    },
+    {
+      "id": 107,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 290",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 294 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "regulation",
+        "public safety",
+        "negligence",
+        "right to information act, 2005 section 290"
+      ],
+      "punishment_reference": "Section 294 – Penalty for violation"
+    },
+    {
+      "id": 108,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 192",
+      "title": "Failure to maintain records",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 137 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "legal compliance",
+        "citizen rights",
+        "penalty",
+        "environment protection act, 1986 section 192"
+      ],
+      "punishment_reference": "Section 137 – Penalty for violation"
+    },
+    {
+      "id": 109,
+      "act": "Companies Act, 2013",
+      "section": "Section 60",
+      "title": "Fraudulent action",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 107 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "unauthorized activity",
+        "documentation",
+        "penalty",
+        "companies act, 2013 section 60"
+      ],
+      "punishment_reference": "Section 107 – Penalty for violation"
+    },
+    {
+      "id": 110,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 130",
+      "title": "Improper use of property",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 278 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "documentation",
+        "fraud",
+        "penalty",
+        "right to information act, 2005 section 130"
+      ],
+      "punishment_reference": "Section 278 – Penalty for violation"
+    },
+    {
+      "id": 111,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 61",
+      "title": "Unauthorized activity",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 161 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "documentation",
+        "public safety",
+        "authority",
+        "right to information act, 2005 section 61"
+      ],
+      "punishment_reference": "Section 161 – Penalty for violation"
+    },
+    {
+      "id": 112,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 80",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 185 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "unauthorized activity",
+        "offence",
+        "documentation",
+        "environment protection act, 1986 section 80"
+      ],
+      "punishment_reference": "Section 185 – Penalty for violation"
+    },
+    {
+      "id": 113,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 280",
+      "title": "Failure to maintain records",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 170 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "legal compliance",
+        "fraud",
+        "regulation",
+        "environment protection act, 1986 section 280"
+      ],
+      "punishment_reference": "Section 170 – Penalty for violation"
+    },
+    {
+      "id": 114,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 240",
+      "title": "Unauthorized activity",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 167 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "law violation",
+        "legal compliance",
+        "citizen rights",
+        "juvenile justice act, 2015 section 240"
+      ],
+      "punishment_reference": "Section 167 – Penalty for violation"
+    },
+    {
+      "id": 115,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 203",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 262 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "fraud",
+        "penalty",
+        "authority",
+        "environment protection act, 1986 section 203"
+      ],
+      "punishment_reference": "Section 262 – Penalty for violation"
+    },
+    {
+      "id": 116,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 14",
+      "title": "Negligence causing risk",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 264 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "citizen rights",
+        "law violation",
+        "legal compliance",
+        "code of criminal procedure, 1973 section 14"
+      ],
+      "punishment_reference": "Section 264 – Penalty for violation"
+    },
+    {
+      "id": 117,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 227",
+      "title": "Negligence causing risk",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 189 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "penalty",
+        "offence",
+        "negligence",
+        "indian contract act, 1872 section 227"
+      ],
+      "punishment_reference": "Section 189 – Penalty for violation"
+    },
+    {
+      "id": 118,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 238",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 163 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "legal compliance",
+        "documentation",
+        "authority",
+        "indian contract act, 1872 section 238"
+      ],
+      "punishment_reference": "Section 163 – Penalty for violation"
+    },
+    {
+      "id": 119,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 54",
+      "title": "Public safety obligation",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 128 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "penalty",
+        "regulation",
+        "legal compliance",
+        "environment protection act, 1986 section 54"
+      ],
+      "punishment_reference": "Section 128 – Penalty for violation"
+    },
+    {
+      "id": 120,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 93",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 284 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "fraud",
+        "public safety",
+        "legal compliance",
+        "motor vehicles act, 1988 section 93"
+      ],
+      "punishment_reference": "Section 284 – Penalty for violation"
+    },
+    {
+      "id": 121,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 115",
+      "title": "Public safety obligation",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 269 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "citizen rights",
+        "law violation",
+        "public safety",
+        "right to information act, 2005 section 115"
+      ],
+      "punishment_reference": "Section 269 – Penalty for violation"
+    },
+    {
+      "id": 122,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 138",
+      "title": "Public safety obligation",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 234 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "offence",
+        "law violation",
+        "unauthorized activity",
+        "right to information act, 2005 section 138"
+      ],
+      "punishment_reference": "Section 234 – Penalty for violation"
+    },
+    {
+      "id": 123,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 298",
+      "title": "Improper use of property",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 120 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "offence",
+        "documentation",
+        "legal compliance",
+        "environment protection act, 1986 section 298"
+      ],
+      "punishment_reference": "Section 120 – Penalty for violation"
+    },
+    {
+      "id": 124,
+      "act": "Companies Act, 2013",
+      "section": "Section 276",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 211 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "authority",
+        "public safety",
+        "negligence",
+        "companies act, 2013 section 276"
+      ],
+      "punishment_reference": "Section 211 – Penalty for violation"
+    },
+    {
+      "id": 125,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 88",
+      "title": "Public safety obligation",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 111 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "regulation",
+        "legal compliance",
+        "fraud",
+        "indian contract act, 1872 section 88"
+      ],
+      "punishment_reference": "Section 111 – Penalty for violation"
+    },
+    {
+      "id": 126,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 87",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 288 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "offence",
+        "fraud",
+        "public safety",
+        "right to information act, 2005 section 87"
+      ],
+      "punishment_reference": "Section 288 – Penalty for violation"
+    },
+    {
+      "id": 127,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 108",
+      "title": "Negligence causing risk",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 118 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "public safety",
+        "fraud",
+        "regulation",
+        "code of criminal procedure, 1973 section 108"
+      ],
+      "punishment_reference": "Section 118 – Penalty for violation"
+    },
+    {
+      "id": 128,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 17",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 187 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "regulation",
+        "fraud",
+        "authority",
+        "information technology act, 2000 section 17"
+      ],
+      "punishment_reference": "Section 187 – Penalty for violation"
+    },
+    {
+      "id": 129,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 289",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 298 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "regulation",
+        "law violation",
+        "public safety",
+        "code of criminal procedure, 1973 section 289"
+      ],
+      "punishment_reference": "Section 298 – Penalty for violation"
+    },
+    {
+      "id": 130,
+      "act": "Companies Act, 2013",
+      "section": "Section 9",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 177 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "authority",
+        "documentation",
+        "legal compliance",
+        "companies act, 2013 section 9"
+      ],
+      "punishment_reference": "Section 177 – Penalty for violation"
+    },
+    {
+      "id": 131,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 72",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 213 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "legal compliance",
+        "offence",
+        "law violation",
+        "consumer protection act, 2019 section 72"
+      ],
+      "punishment_reference": "Section 213 – Penalty for violation"
+    },
+    {
+      "id": 132,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 165",
+      "title": "Improper use of property",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 143 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "penalty",
+        "legal compliance",
+        "law violation",
+        "right to information act, 2005 section 165"
+      ],
+      "punishment_reference": "Section 143 – Penalty for violation"
+    },
+    {
+      "id": 133,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 77",
+      "title": "Failure to maintain records",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 191 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "authority",
+        "penalty",
+        "regulation",
+        "environment protection act, 1986 section 77"
+      ],
+      "punishment_reference": "Section 191 – Penalty for violation"
+    },
+    {
+      "id": 134,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 46",
+      "title": "Failure to maintain records",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 209 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "citizen rights",
+        "legal compliance",
+        "fraud",
+        "juvenile justice act, 2015 section 46"
+      ],
+      "punishment_reference": "Section 209 – Penalty for violation"
+    },
+    {
+      "id": 135,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 276",
+      "title": "Failure to maintain records",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 145 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "negligence",
+        "unauthorized activity",
+        "public safety",
+        "code of criminal procedure, 1973 section 276"
+      ],
+      "punishment_reference": "Section 145 – Penalty for violation"
+    },
+    {
+      "id": 136,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 187",
+      "title": "Fraudulent action",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 117 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "public safety",
+        "citizen rights",
+        "authority",
+        "code of criminal procedure, 1973 section 187"
+      ],
+      "punishment_reference": "Section 117 – Penalty for violation"
+    },
+    {
+      "id": 137,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 287",
+      "title": "Fraudulent action",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 180 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "public safety",
+        "offence",
+        "penalty",
+        "code of criminal procedure, 1973 section 287"
+      ],
+      "punishment_reference": "Section 180 – Penalty for violation"
+    },
+    {
+      "id": 138,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 291",
+      "title": "Failure to maintain records",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 228 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "citizen rights",
+        "negligence",
+        "public safety",
+        "environment protection act, 1986 section 291"
+      ],
+      "punishment_reference": "Section 228 – Penalty for violation"
+    },
+    {
+      "id": 139,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 176",
+      "title": "Improper use of property",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 269 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "regulation",
+        "law violation",
+        "public safety",
+        "ipc 176",
+        "section 176"
+      ],
+      "punishment_reference": "Section 269 – Penalty for violation"
+    },
+    {
+      "id": 140,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 73",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 188 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "legal compliance",
+        "offence",
+        "negligence",
+        "consumer protection act, 2019 section 73"
+      ],
+      "punishment_reference": "Section 188 – Penalty for violation"
+    },
+    {
+      "id": 141,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 6",
+      "title": "Improper use of property",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 115 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "regulation",
+        "authority",
+        "fraud",
+        "motor vehicles act, 1988 section 6"
+      ],
+      "punishment_reference": "Section 115 – Penalty for violation"
+    },
+    {
+      "id": 142,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 203",
+      "title": "General compliance requirement",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 235 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "unauthorized activity",
+        "penalty",
+        "legal compliance",
+        "ipc 203",
+        "section 203"
+      ],
+      "punishment_reference": "Section 235 – Penalty for violation"
+    },
+    {
+      "id": 143,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 24",
+      "title": "Unauthorized activity",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 292 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "documentation",
+        "legal compliance",
+        "law violation",
+        "juvenile justice act, 2015 section 24"
+      ],
+      "punishment_reference": "Section 292 – Penalty for violation"
+    },
+    {
+      "id": 144,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 8",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 179 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "offence",
+        "law violation",
+        "authority",
+        "information technology act, 2000 section 8"
+      ],
+      "punishment_reference": "Section 179 – Penalty for violation"
+    },
+    {
+      "id": 145,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 179",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 142 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "public safety",
+        "authority",
+        "documentation",
+        "ipc 179",
+        "section 179"
+      ],
+      "punishment_reference": "Section 142 – Penalty for violation"
+    },
+    {
+      "id": 146,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 215",
+      "title": "Fraudulent action",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 296 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "unauthorized activity",
+        "law violation",
+        "negligence",
+        "right to information act, 2005 section 215"
+      ],
+      "punishment_reference": "Section 296 – Penalty for violation"
+    },
+    {
+      "id": 147,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 291",
+      "title": "Public safety obligation",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 290 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "legal compliance",
+        "public safety",
+        "citizen rights",
+        "information technology act, 2000 section 291"
+      ],
+      "punishment_reference": "Section 290 – Penalty for violation"
+    },
+    {
+      "id": 148,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 249",
+      "title": "Improper use of property",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 287 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "documentation",
+        "authority",
+        "public safety",
+        "indian contract act, 1872 section 249"
+      ],
+      "punishment_reference": "Section 287 – Penalty for violation"
+    },
+    {
+      "id": 149,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 93",
+      "title": "Fraudulent action",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 119 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "authority",
+        "documentation",
+        "penalty",
+        "juvenile justice act, 2015 section 93"
+      ],
+      "punishment_reference": "Section 119 – Penalty for violation"
+    },
+    {
+      "id": 150,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 1",
+      "title": "Fraudulent action",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 230 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "citizen rights",
+        "public safety",
+        "negligence",
+        "indian contract act, 1872 section 1"
+      ],
+      "punishment_reference": "Section 230 – Penalty for violation"
+    },
+    {
+      "id": 151,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 193",
+      "title": "Improper use of property",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 275 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "negligence",
+        "penalty",
+        "public safety",
+        "indian contract act, 1872 section 193"
+      ],
+      "punishment_reference": "Section 275 – Penalty for violation"
+    },
+    {
+      "id": 152,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 68",
+      "title": "Unauthorized activity",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 118 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "negligence",
+        "unauthorized activity",
+        "penalty",
+        "consumer protection act, 2019 section 68"
+      ],
+      "punishment_reference": "Section 118 – Penalty for violation"
+    },
+    {
+      "id": 153,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 72",
+      "title": "General compliance requirement",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 258 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "fraud",
+        "citizen rights",
+        "public safety",
+        "indian contract act, 1872 section 72"
+      ],
+      "punishment_reference": "Section 258 – Penalty for violation"
+    },
+    {
+      "id": 154,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 135",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 175 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "unauthorized activity",
+        "offence",
+        "law violation",
+        "code of criminal procedure, 1973 section 135"
+      ],
+      "punishment_reference": "Section 175 – Penalty for violation"
+    },
+    {
+      "id": 155,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 257",
+      "title": "Failure to maintain records",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 104 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "negligence",
+        "offence",
+        "documentation",
+        "juvenile justice act, 2015 section 257"
+      ],
+      "punishment_reference": "Section 104 – Penalty for violation"
+    },
+    {
+      "id": 156,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 107",
+      "title": "Public safety obligation",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 121 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "regulation",
+        "penalty",
+        "legal compliance",
+        "environment protection act, 1986 section 107"
+      ],
+      "punishment_reference": "Section 121 – Penalty for violation"
+    },
+    {
+      "id": 157,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 190",
+      "title": "Public safety obligation",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 198 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "legal compliance",
+        "fraud",
+        "penalty",
+        "code of criminal procedure, 1973 section 190"
+      ],
+      "punishment_reference": "Section 198 – Penalty for violation"
+    },
+    {
+      "id": 158,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 247",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 152 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "offence",
+        "public safety",
+        "fraud",
+        "ipc 247",
+        "section 247"
+      ],
+      "punishment_reference": "Section 152 – Penalty for violation"
+    },
+    {
+      "id": 159,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 281",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 199 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "law violation",
+        "regulation",
+        "offence",
+        "right to information act, 2005 section 281"
+      ],
+      "punishment_reference": "Section 199 – Penalty for violation"
+    },
+    {
+      "id": 160,
+      "act": "Companies Act, 2013",
+      "section": "Section 28",
+      "title": "General compliance requirement",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 154 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "negligence",
+        "public safety",
+        "authority",
+        "companies act, 2013 section 28"
+      ],
+      "punishment_reference": "Section 154 – Penalty for violation"
+    },
+    {
+      "id": 161,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 160",
+      "title": "Public safety obligation",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 111 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "offence",
+        "authority",
+        "legal compliance",
+        "juvenile justice act, 2015 section 160"
+      ],
+      "punishment_reference": "Section 111 – Penalty for violation"
+    },
+    {
+      "id": 162,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 56",
+      "title": "General compliance requirement",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 265 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "documentation",
+        "fraud",
+        "law violation",
+        "environment protection act, 1986 section 56"
+      ],
+      "punishment_reference": "Section 265 – Penalty for violation"
+    },
+    {
+      "id": 163,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 166",
+      "title": "Unauthorized activity",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 234 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "regulation",
+        "public safety",
+        "citizen rights",
+        "information technology act, 2000 section 166"
+      ],
+      "punishment_reference": "Section 234 – Penalty for violation"
+    },
+    {
+      "id": 164,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 130",
+      "title": "Unauthorized activity",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 261 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "authority",
+        "law violation",
+        "documentation",
+        "environment protection act, 1986 section 130"
+      ],
+      "punishment_reference": "Section 261 – Penalty for violation"
+    },
+    {
+      "id": 165,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 37",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 164 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "authority",
+        "public safety",
+        "documentation",
+        "ipc 37",
+        "section 37"
+      ],
+      "punishment_reference": "Section 164 – Penalty for violation"
+    },
+    {
+      "id": 166,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 276",
+      "title": "Improper use of property",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 111 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "offence",
+        "unauthorized activity",
+        "citizen rights",
+        "environment protection act, 1986 section 276"
+      ],
+      "punishment_reference": "Section 111 – Penalty for violation"
+    },
+    {
+      "id": 167,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 97",
+      "title": "Improper use of property",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 225 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "penalty",
+        "law violation",
+        "documentation",
+        "environment protection act, 1986 section 97"
+      ],
+      "punishment_reference": "Section 225 – Penalty for violation"
+    },
+    {
+      "id": 168,
+      "act": "Companies Act, 2013",
+      "section": "Section 133",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 145 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "documentation",
+        "regulation",
+        "authority",
+        "companies act, 2013 section 133"
+      ],
+      "punishment_reference": "Section 145 – Penalty for violation"
+    },
+    {
+      "id": 169,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 95",
+      "title": "General compliance requirement",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 112 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "legal compliance",
+        "fraud",
+        "negligence",
+        "consumer protection act, 2019 section 95"
+      ],
+      "punishment_reference": "Section 112 – Penalty for violation"
+    },
+    {
+      "id": 170,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 123",
+      "title": "Fraudulent action",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 211 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "documentation",
+        "offence",
+        "penalty",
+        "information technology act, 2000 section 123"
+      ],
+      "punishment_reference": "Section 211 – Penalty for violation"
+    },
+    {
+      "id": 171,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 78",
+      "title": "Unauthorized activity",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 109 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "unauthorized activity",
+        "penalty",
+        "offence",
+        "ipc 78",
+        "section 78"
+      ],
+      "punishment_reference": "Section 109 – Penalty for violation"
+    },
+    {
+      "id": 172,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 62",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 292 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "negligence",
+        "unauthorized activity",
+        "regulation",
+        "indian contract act, 1872 section 62"
+      ],
+      "punishment_reference": "Section 292 – Penalty for violation"
+    },
+    {
+      "id": 173,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 187",
+      "title": "Negligence causing risk",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 107 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "documentation",
+        "law violation",
+        "legal compliance",
+        "indian contract act, 1872 section 187"
+      ],
+      "punishment_reference": "Section 107 – Penalty for violation"
+    },
+    {
+      "id": 174,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 116",
+      "title": "Failure to maintain records",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 108 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "authority",
+        "law violation",
+        "fraud",
+        "ipc 116",
+        "section 116"
+      ],
+      "punishment_reference": "Section 108 – Penalty for violation"
+    },
+    {
+      "id": 175,
+      "act": "Companies Act, 2013",
+      "section": "Section 227",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 240 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "public safety",
+        "documentation",
+        "citizen rights",
+        "companies act, 2013 section 227"
+      ],
+      "punishment_reference": "Section 240 – Penalty for violation"
+    },
+    {
+      "id": 176,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 218",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 246 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "authority",
+        "fraud",
+        "citizen rights",
+        "right to information act, 2005 section 218"
+      ],
+      "punishment_reference": "Section 246 – Penalty for violation"
+    },
+    {
+      "id": 177,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 140",
+      "title": "Public safety obligation",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 188 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "offence",
+        "law violation",
+        "authority",
+        "ipc 140",
+        "section 140"
+      ],
+      "punishment_reference": "Section 188 – Penalty for violation"
+    },
+    {
+      "id": 178,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 93",
+      "title": "Public safety obligation",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 199 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "regulation",
+        "public safety",
+        "offence",
+        "consumer protection act, 2019 section 93"
+      ],
+      "punishment_reference": "Section 199 – Penalty for violation"
+    },
+    {
+      "id": 179,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 127",
+      "title": "General compliance requirement",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 115 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "unauthorized activity",
+        "negligence",
+        "penalty",
+        "right to information act, 2005 section 127"
+      ],
+      "punishment_reference": "Section 115 – Penalty for violation"
+    },
+    {
+      "id": 180,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 229",
+      "title": "Failure to maintain records",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 192 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "negligence",
+        "documentation",
+        "unauthorized activity",
+        "code of criminal procedure, 1973 section 229"
+      ],
+      "punishment_reference": "Section 192 – Penalty for violation"
+    },
+    {
+      "id": 181,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 76",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 223 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "public safety",
+        "negligence",
+        "regulation",
+        "motor vehicles act, 1988 section 76"
+      ],
+      "punishment_reference": "Section 223 – Penalty for violation"
+    },
+    {
+      "id": 182,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 199",
+      "title": "General compliance requirement",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 285 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "penalty",
+        "citizen rights",
+        "negligence",
+        "motor vehicles act, 1988 section 199"
+      ],
+      "punishment_reference": "Section 285 – Penalty for violation"
+    },
+    {
+      "id": 183,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 254",
+      "title": "General compliance requirement",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 253 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "fraud",
+        "unauthorized activity",
+        "documentation",
+        "ipc 254",
+        "section 254"
+      ],
+      "punishment_reference": "Section 253 – Penalty for violation"
+    },
+    {
+      "id": 184,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 143",
+      "title": "Public safety obligation",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 266 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "public safety",
+        "documentation",
+        "offence",
+        "right to information act, 2005 section 143"
+      ],
+      "punishment_reference": "Section 266 – Penalty for violation"
+    },
+    {
+      "id": 185,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 256",
+      "title": "Negligence causing risk",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 222 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "documentation",
+        "legal compliance",
+        "penalty",
+        "environment protection act, 1986 section 256"
+      ],
+      "punishment_reference": "Section 222 – Penalty for violation"
+    },
+    {
+      "id": 186,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 188",
+      "title": "Improper use of property",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 231 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "law violation",
+        "unauthorized activity",
+        "regulation",
+        "right to information act, 2005 section 188"
+      ],
+      "punishment_reference": "Section 231 – Penalty for violation"
+    },
+    {
+      "id": 187,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 282",
+      "title": "Negligence causing risk",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 104 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "public safety",
+        "penalty",
+        "legal compliance",
+        "ipc 282",
+        "section 282"
+      ],
+      "punishment_reference": "Section 104 – Penalty for violation"
+    },
+    {
+      "id": 188,
+      "act": "Companies Act, 2013",
+      "section": "Section 77",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 118 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "negligence",
+        "offence",
+        "citizen rights",
+        "companies act, 2013 section 77"
+      ],
+      "punishment_reference": "Section 118 – Penalty for violation"
+    },
+    {
+      "id": 189,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 44",
+      "title": "General compliance requirement",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 245 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "penalty",
+        "regulation",
+        "fraud",
+        "information technology act, 2000 section 44"
+      ],
+      "punishment_reference": "Section 245 – Penalty for violation"
+    },
+    {
+      "id": 190,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 228",
+      "title": "Negligence causing risk",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 157 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "penalty",
+        "fraud",
+        "law violation",
+        "indian contract act, 1872 section 228"
+      ],
+      "punishment_reference": "Section 157 – Penalty for violation"
+    },
+    {
+      "id": 191,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 10",
+      "title": "Public safety obligation",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 129 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "authority",
+        "law violation",
+        "public safety",
+        "indian contract act, 1872 section 10"
+      ],
+      "punishment_reference": "Section 129 – Penalty for violation"
+    },
+    {
+      "id": 192,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 39",
+      "title": "Public safety obligation",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 162 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "offence",
+        "regulation",
+        "public safety",
+        "right to information act, 2005 section 39"
+      ],
+      "punishment_reference": "Section 162 – Penalty for violation"
+    },
+    {
+      "id": 193,
+      "act": "Companies Act, 2013",
+      "section": "Section 52",
+      "title": "Failure to maintain records",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 138 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "public safety",
+        "law violation",
+        "fraud",
+        "companies act, 2013 section 52"
+      ],
+      "punishment_reference": "Section 138 – Penalty for violation"
+    },
+    {
+      "id": 194,
+      "act": "Companies Act, 2013",
+      "section": "Section 79",
+      "title": "Negligence causing risk",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 276 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "fraud",
+        "penalty",
+        "citizen rights",
+        "companies act, 2013 section 79"
+      ],
+      "punishment_reference": "Section 276 – Penalty for violation"
+    },
+    {
+      "id": 195,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 217",
+      "title": "Public safety obligation",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 159 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "negligence",
+        "offence",
+        "public safety",
+        "ipc 217",
+        "section 217"
+      ],
+      "punishment_reference": "Section 159 – Penalty for violation"
+    },
+    {
+      "id": 196,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 136",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 287 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "regulation",
+        "unauthorized activity",
+        "citizen rights",
+        "code of criminal procedure, 1973 section 136"
+      ],
+      "punishment_reference": "Section 287 – Penalty for violation"
+    },
+    {
+      "id": 197,
+      "act": "Companies Act, 2013",
+      "section": "Section 40",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 124 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "citizen rights",
+        "negligence",
+        "offence",
+        "companies act, 2013 section 40"
+      ],
+      "punishment_reference": "Section 124 – Penalty for violation"
+    },
+    {
+      "id": 198,
+      "act": "Code of Criminal Procedure, 1973",
+      "section": "Section 288",
+      "title": "Improper use of property",
+      "description": "This section of the Code of Criminal Procedure, 1973 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 297 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "law violation",
+        "public safety",
+        "authority",
+        "code of criminal procedure, 1973 section 288"
+      ],
+      "punishment_reference": "Section 297 – Penalty for violation"
+    },
+    {
+      "id": 199,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 90",
+      "title": "Failure to maintain records",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 218 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "documentation",
+        "unauthorized activity",
+        "legal compliance",
+        "consumer protection act, 2019 section 90"
+      ],
+      "punishment_reference": "Section 218 – Penalty for violation"
+    },
+    {
+      "id": 200,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 266",
+      "title": "Unauthorized activity",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 165 – Penalty for violation",
+      "keywords": [
+        "regulation",
+        "fraud",
+        "unauthorized activity",
+        "authority",
+        "consumer protection act, 2019 section 266"
+      ],
+      "punishment_reference": "Section 165 – Penalty for violation"
+    },
+    {
+      "id": 201,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 237",
+      "title": "Fraudulent action",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 267 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "citizen rights",
+        "documentation",
+        "law violation",
+        "environment protection act, 1986 section 237"
+      ],
+      "punishment_reference": "Section 267 – Penalty for violation"
+    },
+    {
+      "id": 202,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 63",
+      "title": "Public safety obligation",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 268 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "public safety",
+        "penalty",
+        "offence",
+        "juvenile justice act, 2015 section 63"
+      ],
+      "punishment_reference": "Section 268 – Penalty for violation"
+    },
+    {
+      "id": 203,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 5",
+      "title": "General compliance requirement",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 267 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "negligence",
+        "legal compliance",
+        "penalty",
+        "juvenile justice act, 2015 section 5"
+      ],
+      "punishment_reference": "Section 267 – Penalty for violation"
+    },
+    {
+      "id": 204,
+      "act": "Information Technology Act, 2000",
+      "section": "Section 31",
+      "title": "Failure to maintain records",
+      "description": "This section of the Information Technology Act, 2000 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 272 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "authority",
+        "negligence",
+        "penalty",
+        "information technology act, 2000 section 31"
+      ],
+      "punishment_reference": "Section 272 – Penalty for violation"
+    },
+    {
+      "id": 205,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 29",
+      "title": "Public safety obligation",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 265 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "unauthorized activity",
+        "public safety",
+        "documentation",
+        "consumer protection act, 2019 section 29"
+      ],
+      "punishment_reference": "Section 265 – Penalty for violation"
+    },
+    {
+      "id": 206,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 180",
+      "title": "Public safety obligation",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 188 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "regulation",
+        "public safety",
+        "documentation",
+        "juvenile justice act, 2015 section 180"
+      ],
+      "punishment_reference": "Section 188 – Penalty for violation"
+    },
+    {
+      "id": 207,
+      "act": "Indian Penal Code, 1860",
+      "section": "Section 213",
+      "title": "Failure to follow procedure",
+      "description": "This section of the Indian Penal Code, 1860 outlines rules regarding failure to follow procedure. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 222 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "legal compliance",
+        "negligence",
+        "fraud",
+        "ipc 213",
+        "section 213"
+      ],
+      "punishment_reference": "Section 222 – Penalty for violation"
+    },
+    {
+      "id": 208,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 195",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 189 – Penalty for violation",
+      "keywords": [
+        "public safety",
+        "fraud",
+        "documentation",
+        "legal compliance",
+        "right to information act, 2005 section 195"
+      ],
+      "punishment_reference": "Section 189 – Penalty for violation"
+    },
+    {
+      "id": 209,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 180",
+      "title": "Failure to maintain records",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 227 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "offence",
+        "negligence",
+        "law violation",
+        "motor vehicles act, 1988 section 180"
+      ],
+      "punishment_reference": "Section 227 – Penalty for violation"
+    },
+    {
+      "id": 210,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 261",
+      "title": "Unauthorized activity",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 263 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "public safety",
+        "law violation",
+        "unauthorized activity",
+        "environment protection act, 1986 section 261"
+      ],
+      "punishment_reference": "Section 263 – Penalty for violation"
+    },
+    {
+      "id": 211,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 239",
+      "title": "Unauthorized activity",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 162 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "citizen rights",
+        "penalty",
+        "offence",
+        "right to information act, 2005 section 239"
+      ],
+      "punishment_reference": "Section 162 – Penalty for violation"
+    },
+    {
+      "id": 212,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 56",
+      "title": "Fraudulent action",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 261 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "citizen rights",
+        "negligence",
+        "public safety",
+        "motor vehicles act, 1988 section 56"
+      ],
+      "punishment_reference": "Section 261 – Penalty for violation"
+    },
+    {
+      "id": 213,
+      "act": "Indian Contract Act, 1872",
+      "section": "Section 254",
+      "title": "Improper use of property",
+      "description": "This section of the Indian Contract Act, 1872 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 272 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "authority",
+        "penalty",
+        "legal compliance",
+        "indian contract act, 1872 section 254"
+      ],
+      "punishment_reference": "Section 272 – Penalty for violation"
+    },
+    {
+      "id": 214,
+      "act": "Companies Act, 2013",
+      "section": "Section 100",
+      "title": "General compliance requirement",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 230 – Penalty for violation",
+      "keywords": [
+        "law violation",
+        "citizen rights",
+        "public safety",
+        "fraud",
+        "companies act, 2013 section 100"
+      ],
+      "punishment_reference": "Section 230 – Penalty for violation"
+    },
+    {
+      "id": 215,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 104",
+      "title": "Unauthorized activity",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding unauthorized activity. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 217 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "regulation",
+        "public safety",
+        "fraud",
+        "motor vehicles act, 1988 section 104"
+      ],
+      "punishment_reference": "Section 217 – Penalty for violation"
+    },
+    {
+      "id": 216,
+      "act": "Right to Information Act, 2005",
+      "section": "Section 101",
+      "title": "General compliance requirement",
+      "description": "This section of the Right to Information Act, 2005 outlines rules regarding general compliance requirement. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 104 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "regulation",
+        "legal compliance",
+        "authority",
+        "right to information act, 2005 section 101"
+      ],
+      "punishment_reference": "Section 104 – Penalty for violation"
+    },
+    {
+      "id": 217,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 10",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 295 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "authority",
+        "law violation",
+        "public safety",
+        "motor vehicles act, 1988 section 10"
+      ],
+      "punishment_reference": "Section 295 – Penalty for violation"
+    },
+    {
+      "id": 218,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 182",
+      "title": "Fraudulent action",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 228 – Penalty for violation",
+      "keywords": [
+        "citizen rights",
+        "negligence",
+        "legal compliance",
+        "public safety",
+        "juvenile justice act, 2015 section 182"
+      ],
+      "punishment_reference": "Section 228 – Penalty for violation"
+    },
+    {
+      "id": 219,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 226",
+      "title": "Negligence causing risk",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding negligence causing risk. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 127 – Penalty for violation",
+      "keywords": [
+        "penalty",
+        "unauthorized activity",
+        "citizen rights",
+        "public safety",
+        "motor vehicles act, 1988 section 226"
+      ],
+      "punishment_reference": "Section 127 – Penalty for violation"
+    },
+    {
+      "id": 220,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 73",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 154 – Penalty for violation",
+      "keywords": [
+        "offence",
+        "citizen rights",
+        "penalty",
+        "legal compliance",
+        "juvenile justice act, 2015 section 73"
+      ],
+      "punishment_reference": "Section 154 – Penalty for violation"
+    },
+    {
+      "id": 221,
+      "act": "Companies Act, 2013",
+      "section": "Section 194",
+      "title": "Public safety obligation",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 148 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "legal compliance",
+        "regulation",
+        "fraud",
+        "companies act, 2013 section 194"
+      ],
+      "punishment_reference": "Section 148 – Penalty for violation"
+    },
+    {
+      "id": 222,
+      "act": "Environment Protection Act, 1986",
+      "section": "Section 193",
+      "title": "Violation of regulatory rule",
+      "description": "This section of the Environment Protection Act, 1986 outlines rules regarding violation of regulatory rule. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 221 – Penalty for violation",
+      "keywords": [
+        "authority",
+        "law violation",
+        "public safety",
+        "legal compliance",
+        "environment protection act, 1986 section 193"
+      ],
+      "punishment_reference": "Section 221 – Penalty for violation"
+    },
+    {
+      "id": 223,
+      "act": "Consumer Protection Act, 2019",
+      "section": "Section 196",
+      "title": "Fraudulent action",
+      "description": "This section of the Consumer Protection Act, 2019 outlines rules regarding fraudulent action. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 187 – Penalty for violation",
+      "keywords": [
+        "legal compliance",
+        "authority",
+        "regulation",
+        "penalty",
+        "consumer protection act, 2019 section 196"
+      ],
+      "punishment_reference": "Section 187 – Penalty for violation"
+    },
+    {
+      "id": 224,
+      "act": "Companies Act, 2013",
+      "section": "Section 80",
+      "title": "Public safety obligation",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding public safety obligation. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 283 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "offence",
+        "unauthorized activity",
+        "law violation",
+        "companies act, 2013 section 80"
+      ],
+      "punishment_reference": "Section 283 – Penalty for violation"
+    },
+    {
+      "id": 225,
+      "act": "Motor Vehicles Act, 1988",
+      "section": "Section 54",
+      "title": "Failure to maintain records",
+      "description": "This section of the Motor Vehicles Act, 1988 outlines rules regarding failure to maintain records. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 292 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "citizen rights",
+        "documentation",
+        "offence",
+        "motor vehicles act, 1988 section 54"
+      ],
+      "punishment_reference": "Section 292 – Penalty for violation"
+    },
+    {
+      "id": 226,
+      "act": "Companies Act, 2013",
+      "section": "Section 232",
+      "title": "Improper use of property",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 212 – Penalty for violation",
+      "keywords": [
+        "fraud",
+        "documentation",
+        "penalty",
+        "negligence",
+        "companies act, 2013 section 232"
+      ],
+      "punishment_reference": "Section 212 – Penalty for violation"
+    },
+    {
+      "id": 227,
+      "act": "Companies Act, 2013",
+      "section": "Section 297",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 153 – Penalty for violation",
+      "keywords": [
+        "negligence",
+        "unauthorized activity",
+        "public safety",
+        "penalty",
+        "companies act, 2013 section 297"
+      ],
+      "punishment_reference": "Section 153 – Penalty for violation"
+    },
+    {
+      "id": 228,
+      "act": "Companies Act, 2013",
+      "section": "Section 248",
+      "title": "Improper use of property",
+      "description": "This section of the Companies Act, 2013 outlines rules regarding improper use of property. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 237 – Penalty for violation",
+      "keywords": [
+        "documentation",
+        "negligence",
+        "fraud",
+        "unauthorized activity",
+        "companies act, 2013 section 248"
+      ],
+      "punishment_reference": "Section 237 – Penalty for violation"
+    },
+    {
+      "id": 229,
+      "act": "Juvenile Justice Act, 2015",
+      "section": "Section 275",
+      "title": "Obstruction of lawful authority",
+      "description": "This section of the Juvenile Justice Act, 2015 outlines rules regarding obstruction of lawful authority. Individuals or organizations must follow the prescribed legal provisions to avoid penalties or legal action.",
+      "punishment": "Refer Section 165 – Penalty for violation",
+      "keywords": [
+        "unauthorized activity",
+        "penalty",
+        "documentation",
+        "negligence",
+        "juvenile justice act, 2015 section 275"
+      ],
+      "punishment_reference": "Section 165 – Penalty for violation"
+    },
+    {
+      "id": 230,
+      "act": "Indian Penal Code",
+      "section": "96",
+      "title": "Right of Private Defence",
+      "description": "Nothing is an offence which is done in the exercise of the right of private defence.",
+      "punishment": "No punishment when self-defense is exercised within legal limits.",
+      "keywords": [
+        "self defence",
+        "attack",
+        "protect myself",
+        "someone attacking me"
+      ]
+    }
+  ]
+}

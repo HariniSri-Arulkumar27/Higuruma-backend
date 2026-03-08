@@ -1,0 +1,22 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-dotenv==1.0.0
+httpx==0.27.2
+boto3==1.29.7
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+aiohttp==3.9.1
+
+# Document Processing Libraries
+pdfplumber==0.10.3
+python-docx==0.8.11
+
+# Machine Learning Libraries
+numpy>=1.26.0
+scikit-learn==1.3.2
+tensorflow>=2.16.0
+pandas==2.1.4
+
+# HuggingFace Dataset Library
+datasets==2.16.1
